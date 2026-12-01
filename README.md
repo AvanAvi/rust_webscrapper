@@ -78,7 +78,7 @@ cargo test -p crawler-core --locked
 ```
 
 Fetch and TLS socket tests use the local mock site and need local networking.
-See [CLAUDE.md](CLAUDE.md) for the full check commands.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full check commands.
 
 ## Conventions and workflow
 

@@ -1,6 +1,6 @@
-# proofcrawl: working notes for Claude
+# Contributing to proofcrawl
 
-Self-hostable Rust crawler whose main output is evidence: one signed receipt per considered URL in a tamper-evident ledger. The full specification lives with the project owner. Build one feature (`F0`, `F1`, …) at a time, end each with the Gate Report, then stop.
+Self-hostable Rust crawler whose main output is evidence: one signed receipt per considered URL in a tamper-evident ledger. Work is built one feature (`F0`, `F1`, …) at a time, and every feature must pass all the checks below before it merges.
 
 ## Commands
 
@@ -37,11 +37,11 @@ Local Postgres for F6 onward: see `docs/DEVELOPMENT.md` (`scripts/dev-db.sh`; an
 - Time and randomness come only through injected `Clock`/`IdSource`.
 - Never log secrets, bodies, or full query strings.
 
-## Rules of engagement
+## Rules
 
 - Only approved dependencies. Before adding one: check crates.io (current version, `rust-version`, not yanked, ≥14 days old), RustSec, and docs.rs for the exact locked version, then record it in `DEPENDENCIES.md`.
 - Tests use only the local `mock-site`, never real third-party sites.
-- Commit messages contain only the owner's message text: no Co-Authored-By trailer, no Claude/Anthropic mention, author and committer = the configured git identity (attribution disabled in the gitignored `.claude/settings.local.json`).
+- Commit author and committer are the contributor's own git identity.
 - Prefer rustls. `deny.toml` bans `openssl`, `openssl-sys`, and `native-tls`.
 
 ## Feature notes
