@@ -6,7 +6,7 @@ Every direct dependency is recorded here with the facts checked before adding it
 |---|---|---|---|---|---|---|
 | syn | 3.0.9 | convention-check | Parses Rust source for the convention checker (spec 3.7 names `syn`). Features: `full`, `parsing`, `visit`; default features off | 1.71 | 2026-10-12 (14 days before adoption) | crates.io: latest stable, not yanked. RustSec: no advisories (no package page). API read from the 3.0.9 sources in the cargo registry |
 | thiserror | 2.0.21 | convention-check | The one error enum per crate (spec 3.5) | 1.77 | 2026-09-23 | crates.io: latest stable, not yanked. RustSec: no advisories (no package page) |
-| url | 2.5.8 | crawler-core | URL parsing (WHATWG), IDNA, dot-segment resolution | 1.63 | 2026-01-05 | Not yanked. RustSec: none for `url`. Pulls `idna` 1.1.0, past the RUSTSEC-2024-0421 fix (>=1.0.0) |
+| url | 2.5.9 | crawler-core | URL parsing (WHATWG), IDNA, dot-segment resolution | 1.63 | 2026-11-20 (11 days before adoption; owner-approved exception to the 14-day rule for a security fix) | Not yanked. RustSec: fixes RUSTSEC-2026-0592 (stack overflow in `Url::origin()` on nested `blob:` URLs, affects <2.5.9). Also moves transitive `form_urlencoded` 1.2.2 to 1.2.3 (same release, rust-version 1.51). Pulls `idna` 1.1.0, past the RUSTSEC-2024-0421 fix (>=1.0.0) |
 | serde | 1.0.229 (`derive`) | crawler-core | Receipt (de)serialization | 1.56 | 2026-07-18 | Not yanked. RustSec: none |
 | serde_json | 1.0.154 | crawler-core | JSON values feeding the canonical encoder | 1.71 | 2026-10-11 | Not yanked. RustSec: none |
 | sha2 | 0.11.1 | crawler-core | SHA-256 for receipts and bodies | 1.88 | 2026-10-12 | Not yanked. RustSec: only RUSTSEC-2021-0100 (0.9.7 only) |
