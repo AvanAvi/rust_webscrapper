@@ -88,3 +88,7 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full rules.
 Work uses short-lived feature branches and pull requests; CI must pass before merge.
 
 License: MIT. See [LICENSE](LICENSE).
+
+## Scope
+
+I started out to build a full, production-ready crawler. Mature crawlers such as [Firecrawl](https://github.com/firecrawl/firecrawl) already do general-purpose crawling well, and matching them would have taken far more time than it was worth, so I limited this project to the evidence side: receipts, signal parsing and policy decisions. Some of the planned items above may stay planned.
